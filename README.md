@@ -1,5 +1,8 @@
 # Gesture-Controlled Particles
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://ravi-swaroop.github.io/gesture-controlled-particles/)
+
 A real-time, interactive 3D particle playground using Three.js that responds to hand gestures detected via webcam.
 
 ## Features
